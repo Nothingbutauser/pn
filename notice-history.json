@@ -1,5 +1,17 @@
 [
   {
+    "savedAt": "2026-12-13T23:59:59.225Z",
+    "reason": "replaced",
+    "notice": {
+      "id": "notice-001",
+      "type": "text",
+      "tag": "공지사항",
+      "title": "해송제 학급부스 물품구입",
+      "body": "# 해송제 학급부스 물품구입\nhttps://docs.google.com/spreadsheets/d/1T_LwfG_8zKoraXKAWCBM5P5uD-l7gC7xD5vvA_ydLok/edit?gid=0#gid=0 틈틈이 입력해놓기!",
+      "date": "2026-12-01"
+    }
+  },
+  {
     "savedAt": "2026-12-01T04:28:16.862Z",
     "reason": "replaced",
     "notice": {
