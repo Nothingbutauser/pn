@@ -1,5 +1,17 @@
 [
   {
+    "savedAt": "2026-12-14T03:39:13.642Z",
+    "reason": "replaced",
+    "notice": {
+      "id": "notice-001",
+      "type": "text",
+      "tag": "공지사항",
+      "title": "컴퓨터함 옆에 마이쮸",
+      "body": "# **이제 없어요**",
+      "date": "2026-12-14"
+    }
+  },
+  {
     "savedAt": "2026-12-14T01:51:23.351Z",
     "reason": "replaced",
     "notice": {
