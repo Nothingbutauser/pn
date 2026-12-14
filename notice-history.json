@@ -1,5 +1,18 @@
 [
   {
+    "savedAt": "2026-12-14T04:16:38.725Z",
+    "reason": "replaced",
+    "notice": {
+      "id": "notice-001",
+      "type": "text",
+      "tag": "공지사항",
+      "title": "브롤스타즈 e스포츠 대회 안내",
+      "body": "## 1. 신청 방법\n기간: 12월 15일 (화) 까지\n인스타그램 @haesong_council (해송중학생회) **DM**으로 팀원 이름 (3명) 및 대표학생 전화번호 전송\n##  2. 일시\n12월 16일(수)~18일(금) 점심시간, 학생자치회실\n\n## 3. 기타\n경기 방식: 3전 2승 (2번 이기면 승리), 1,2라운드는 팀마다 맵을 선정한 후 승패가 겨뤄지지 않으면 가위바위보 승리 팀 선정 맵으로 진행\n\n***원본 게시물은 사진 첨부 참조***",
+      "date": "2026-12-14",
+      "imageUrl": "https://raw.githubusercontent.com/NothingButAUser/pn/main/images/notice-001-1797219550871.jpg"
+    }
+  },
+  {
     "savedAt": "2026-12-14T03:39:13.642Z",
     "reason": "replaced",
     "notice": {
