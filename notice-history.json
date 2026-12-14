@@ -1,5 +1,17 @@
 [
   {
+    "savedAt": "2026-12-14T01:47:47.736Z",
+    "reason": "replaced",
+    "notice": {
+      "id": "notice-001",
+      "type": "text",
+      "tag": "공지사항",
+      "title": "학교 컴퓨터함에 옆에 마이쮸",
+      "body": "~~조금씩만~~ 드세요",
+      "date": "2026-12-14"
+    }
+  },
+  {
     "savedAt": "2026-12-13T23:59:59.225Z",
     "reason": "replaced",
     "notice": {
