@@ -1,5 +1,22 @@
 [
   {
+    "savedAt": "2026-12-21T07:39:50.291Z",
+    "reason": "replaced",
+    "notice": {
+      "id": "notice-001",
+      "type": "text",
+      "tag": "공지사항",
+      "title": "Image test 3 images",
+      "body": "Why not 3?",
+      "date": "2026-12-21",
+      "images": [
+        "https://raw.githubusercontent.com/NothingButAUser/pn/main/images/notice-001-1797838693458-1.png",
+        "https://raw.githubusercontent.com/NothingButAUser/pn/main/images/notice-001-1797838693458-2.png",
+        "https://raw.githubusercontent.com/NothingButAUser/pn/main/images/notice-001-1797838693458-3.png"
+      ]
+    }
+  },
+  {
     "savedAt": "2026-12-21T07:38:18.287Z",
     "reason": "replaced",
     "notice": {
