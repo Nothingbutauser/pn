@@ -1,5 +1,17 @@
 [
   {
+    "savedAt": "2026-12-21T07:40:00.190Z",
+    "reason": "deleted",
+    "notice": {
+      "id": "notice-001",
+      "type": "text",
+      "tag": "공지사항",
+      "title": "너ㅏㄹ;어ㅏㄴ",
+      "body": "ㅗ모몸",
+      "date": "2026-12-21"
+    }
+  },
+  {
     "savedAt": "2026-12-21T07:39:50.291Z",
     "reason": "replaced",
     "notice": {
