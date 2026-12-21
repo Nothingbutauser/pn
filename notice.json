@@ -1,9 +1,13 @@
 {
-  "id": "Tell T",
+  "id": "notice-001",
   "type": "text",
   "tag": "공지사항",
-  "title": "화장실 사용 주의",
-  "body": "화장실 사용 시 휴지/오물투척,체육복방치,시설물 파손 금지!!!",
-  "date": "2026-09-29",
-  "imageUrl": "https://raw.githubusercontent.com/NothingButAUser/pn/main/images/Tell T-1790661775195.png"
+  "title": "Image test 3 images",
+  "body": "Why not 3?",
+  "date": "2026-12-21",
+  "images": [
+    "https://raw.githubusercontent.com/NothingButAUser/pn/main/images/notice-001-1797838693458-1.png",
+    "https://raw.githubusercontent.com/NothingButAUser/pn/main/images/notice-001-1797838693458-2.png",
+    "https://raw.githubusercontent.com/NothingButAUser/pn/main/images/notice-001-1797838693458-3.png"
+  ]
 }
