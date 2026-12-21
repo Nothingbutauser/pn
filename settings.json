@@ -1,7 +1,7 @@
 {
-  "anim": true,
+  "anim": false,
   "snow": "auto",
   "pmAuto": false,
   "weekClose": 30,
-  "updated": 1797813972497
+  "updated": 1797813973497
 }
