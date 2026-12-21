@@ -2,8 +2,11 @@
   "id": "notice-001",
   "type": "text",
   "tag": "공지사항",
-  "title": "해송제 일정",
-  "body": "Something is not coming in 8 days",
-  "date": "2026-12-29",
-  "imageUrl": "https://raw.githubusercontent.com/NothingButAUser/pn/main/images/notice-001-1797826140571.png"
+  "title": "Testing two notices at once",
+  "body": "Uhh.....",
+  "date": "2026-12-21",
+  "images": [
+    "https://raw.githubusercontent.com/NothingButAUser/pn/main/images/notice-001-1797838127892-1.png",
+    "https://raw.githubusercontent.com/NothingButAUser/pn/main/images/notice-001-1797838127892-2.png"
+  ]
 }
