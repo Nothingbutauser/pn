@@ -1,5 +1,21 @@
 [
   {
+    "savedAt": "2026-12-21T07:38:18.287Z",
+    "reason": "replaced",
+    "notice": {
+      "id": "notice-001",
+      "type": "text",
+      "tag": "공지사항",
+      "title": "Testing two notices at once",
+      "body": "Uhh.....",
+      "date": "2026-12-21",
+      "images": [
+        "https://raw.githubusercontent.com/NothingButAUser/pn/main/images/notice-001-1797838127892-1.png",
+        "https://raw.githubusercontent.com/NothingButAUser/pn/main/images/notice-001-1797838127892-2.png"
+      ]
+    }
+  },
+  {
     "savedAt": "2026-12-21T07:28:51.815Z",
     "reason": "replaced",
     "notice": {
