@@ -1,5 +1,17 @@
 [
   {
+    "savedAt": "2026-12-22T17:48:58.495Z",
+    "reason": "replaced",
+    "notice": {
+      "id": "notice-001",
+      "type": "text",
+      "tag": "공지사항",
+      "title": "Ap",
+      "body": "Hu",
+      "date": "2035-07-12"
+    }
+  },
+  {
     "savedAt": "2026-12-22T17:48:43.825Z",
     "reason": "replaced",
     "notice": {
