@@ -1,11 +1,11 @@
 {
   "id": "notice-001",
   "type": "text",
-  "tag": "공지사항",
-  "title": "문제",
-  "body": "hi this is james",
-  "date": "2026-12-23",
+  "tag": "고등학교입학",
+  "title": "2027학년도 고입 일정",
+  "body": "고등학교 입학 일정 3개",
+  "date": "2026-12-30",
   "images": [
-    "https://raw.githubusercontent.com/NothingButAUser/pn/main/images/notice-001-1797984106125-1.png"
+    "https://raw.githubusercontent.com/NothingButAUser/pn/main/images/notice-001-1798588555068-1.png"
   ]
 }
