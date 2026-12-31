@@ -1,6 +1,11 @@
 {
-  "tag": "공지사항",
-  "title": "",
-  "body": "",
-  "date": ""
+  "id": "notice-001",
+  "type": "text",
+  "tag": "고등학교진학",
+  "title": "2027학년도 고등학교 입학 일정",
+  "body": "2027학년도 고등학교 입학에 관련된 일정에 대한 안내입니다.",
+  "date": "2026-12-31",
+  "images": [
+    "https://raw.githubusercontent.com/NothingButAUser/pn/main/images/notice-001-1798689004205-1.png"
+  ]
 }
