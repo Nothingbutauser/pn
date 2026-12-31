@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "savedAt": "2026-12-31T03:50:06.880Z",
+    "reason": "replaced",
+    "notice": {
+      "tag": "공지사항",
+      "title": "",
+      "body": "",
+      "date": ""
+    }
+  }
+]
